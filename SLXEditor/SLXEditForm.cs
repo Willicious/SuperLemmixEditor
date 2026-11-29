@@ -1735,7 +1735,6 @@ namespace SLXEditor
 
                 curSettings.RecentLevels.Remove(filename);
                 UpdateRecentLevelsMenu();
-                curSettings.SaveSettings();
 
                 return;
             }
@@ -1933,6 +1932,12 @@ namespace SLXEditor
         private void checkForUpdatesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             CheckForUpdates();
+        }
+
+        private void openRecentToolStripMenuItem_MouseEnter(object sender, EventArgs e)
+        {
+            if (!openRecentToolStripMenuItem.DropDown.Visible)
+                UpdateRecentLevelsMenu();
         }
     }
 }

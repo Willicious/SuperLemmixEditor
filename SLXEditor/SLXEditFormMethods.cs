@@ -676,7 +676,6 @@ Ladderer=10";
             if (!string.IsNullOrEmpty(level.FilePathToSave))
             {
                 curSettings.RecentLevels.Add(level.FilePathToSave);
-                curSettings.SaveSettings();
                 UpdateRecentLevelsMenu();
             }
 
@@ -768,7 +767,6 @@ Ladderer=10";
         private void ClearRecentLevels()
         {
             curSettings.RecentLevels.Clear();
-            curSettings.SaveSettings();
             UpdateRecentLevelsMenu();
         }
 

@@ -451,8 +451,19 @@ namespace SLXEditor
 
             int index = 1;
 
-            foreach (string level in curSettings.RecentLevels.Levels)
+            foreach (string level in curSettings.RecentLevels.Levels.ToList())
             {
+                // Skip the currently open level
+                if (string.Equals(level, CurLevel.FilePathToSave, StringComparison.OrdinalIgnoreCase))
+                    continue;
+
+                // Remove files that no longer exist
+                if (!File.Exists(level))
+                {
+                    curSettings.RecentLevels.Remove(level);
+                    continue;
+                }
+
                 ToolStripMenuItem item = new ToolStripMenuItem();
 
                 if (index <= 9)
@@ -465,12 +476,13 @@ namespace SLXEditor
 
                 item.Click += RecentLevel_Click;
 
-                openRecentToolStripMenuItem.DropDownItems.Insert(index - 1, item);
+                items.Insert(index - 1, item);
 
                 index++;
             }
 
-            openRecentToolStripMenuItem.Enabled = curSettings.RecentLevels.Levels.Count > 0;
+            openRecentToolStripMenuItem.Enabled = index > 1;
+            curSettings.SaveSettings();
         }
 
         private void SetMetaDataPanel()

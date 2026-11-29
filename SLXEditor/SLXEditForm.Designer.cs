@@ -454,16 +454,17 @@
             this.openRecentToolStripMenuItem.Name = "openRecentToolStripMenuItem";
             this.openRecentToolStripMenuItem.Size = new System.Drawing.Size(354, 34);
             this.openRecentToolStripMenuItem.Text = "Open Recent";
+            this.openRecentToolStripMenuItem.MouseEnter += new System.EventHandler(this.openRecentToolStripMenuItem_MouseEnter);
             // 
             // openRecentSeparator
             // 
             this.openRecentSeparator.Name = "openRecentSeparator";
-            this.openRecentSeparator.Size = new System.Drawing.Size(259, 6);
+            this.openRecentSeparator.Size = new System.Drawing.Size(267, 6);
             // 
             // clearRecentLevelsToolStripMenuItem
             // 
             this.clearRecentLevelsToolStripMenuItem.Name = "clearRecentLevelsToolStripMenuItem";
-            this.clearRecentLevelsToolStripMenuItem.Size = new System.Drawing.Size(262, 34);
+            this.clearRecentLevelsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
             this.clearRecentLevelsToolStripMenuItem.Text = "Clear Recent Levels";
             this.clearRecentLevelsToolStripMenuItem.Click += new System.EventHandler(this.clearRecentLevelsToolStripMenuItem_Click);
             // 
