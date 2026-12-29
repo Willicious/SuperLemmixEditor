@@ -113,37 +113,8 @@ namespace SLXEditor
             //WriteBoldText(richTextBox, "\n• Template Bold Text\n");
             //richTextBox.AppendText(" • Template Text.\n");
 
-            WriteBoldText(richTextBox, "\n• Online Updates\n");
-            richTextBox.AppendText(" • The Editor can now check online for updates! This happens automatically once per week when starting the Editor, or can be done manually using 'Help > Check For Updates...'\n");
-
-            WriteBoldText(richTextBox, "\n• Global/Special Backgrounds\n");
-            richTextBox.AppendText(" • The background tiles from 'special' (amiga_blue and dos_black) are now available globally.\n");
-            richTextBox.AppendText(" • The background tiles from 'proxima_tile' are matched to their associated 'orig_*' and 'ohno_*' styles.\n");
-            richTextBox.AppendText(" • PLEASE NOTE - The tiles previously in CE versions of 'orig_*' and 'ohno_*' have now been removed to avoid duplication. They can still be accessed from these styles as before, but now point to the relevant background tile in 'proxima_tile'. This is to ensure cross-compatibility with the NeoLemmix styles.\n");
-
-            WriteBoldText(richTextBox, "\n• Hotkey Config\n");
-            richTextBox.AppendText(" • Added 'Clear Current Key' button.\n");
-            richTextBox.AppendText(" • Bugfix - 'Edited' label persists until changes have been saved successfully.\n");
-
-            WriteBoldText(richTextBox, "\n• Piece Highlight\n");
-            richTextBox.AppendText(" • When loading a style from a selected piece (from the button on the Pieces tab), the piece is now highlighted in the Piece Browser.\n");
-
-            WriteBoldText(richTextBox, "\n• Piece Search\n");
-            richTextBox.AppendText(" • Added a 'Load Piece' button. When clicked, the relevant style is loaded and the selected piece is highlighted in the Piece Browser.\n");
-
-            WriteBoldText(richTextBox, "\n• Misc UI\n");
-            richTextBox.AppendText(" • Added default title 'Untitled' when creating a new level.\n");
-            richTextBox.AppendText(" • Added setting for 'Always Use Auto Screen Start'.\n");
-            richTextBox.AppendText(" • Added control hints for various buttons/controls.\n");
-            richTextBox.AppendText(" • Moved 'Snap to Grid' to 'View' menu.\n");
-            richTextBox.AppendText(" • Moved 'About' to 'Help' menu.\n");
-
             WriteBoldText(richTextBox, "\n• Bugfixes\n");
-            richTextBox.AppendText(" • Talisman dialog accounts for Skill Min/Max when saving. This prevents the erroneous 'has no requirements' popup.\n");
-            richTextBox.AppendText(" • Unknown hotkey strings are tolerated (and ignored/replaced with default).\n");
-            richTextBox.AppendText(" • Entrance Hatches are only ever moved by 1 index when using Draw Sooner/Later.\n");
-            richTextBox.AppendText(" • When settings can't be saved for any reason, the Editor fails silently and logs the error rather than crashing.\n");
-            richTextBox.AppendText(" • Combos no longer pull focus from text inputs when the text is actually being edited.\n");
+            richTextBox.AppendText(" • Templates and levels are now added to 'Recent' list when saving.\n");
 
             // =======================
             // All Features
@@ -161,6 +132,14 @@ namespace SLXEditor
 
             WriteBoldText(richTextBox, "\n• Open Recent\n");
             richTextBox.AppendText(" • Recent levels can now be opened via File > Open Recent.\n");
+
+            WriteBoldText(richTextBox, "\n• Online Updates\n");
+            richTextBox.AppendText(" • The Editor can now check online for updates! This happens automatically once per week when starting the Editor, or can be done manually using 'Help > Check For Updates...'\n");
+
+            WriteBoldText(richTextBox, "\n• Hotkey Config\n");
+            richTextBox.AppendText(" • Added ability to customize all Editor hotkeys.\n");
+            richTextBox.AppendText(" • Added 'Clear Current Key' button.\n");
+            richTextBox.AppendText(" • Bugfix - 'Edited' label persists until changes have been saved successfully.\n");
 
             WriteBoldText(richTextBox, "\n• Crop Level Width/Height\n");
             richTextBox.AppendText(" • Added a new Crop rectangle which makes it much quicker and easier to adjust level width and height to fit the layout.\n");
@@ -183,6 +162,10 @@ namespace SLXEditor
             WriteBoldText(richTextBox, "\n• Piece Search\n");
             richTextBox.AppendText(" • 'Background' objects are recognised as 'Decoration'.\n");
             richTextBox.AppendText(" • Added support for 'Paint' objects.\n");
+            richTextBox.AppendText(" • Added a 'Load Piece' button. When clicked, the relevant style is loaded and the selected piece is highlighted in the Piece Browser.\n");
+
+            WriteBoldText(richTextBox, "\n• Piece Highlight\n");
+            richTextBox.AppendText(" • When loading a style from a selected piece (from the button on the Pieces tab), the piece is now highlighted in the Piece Browser.\n");
 
             WriteBoldText(richTextBox, "\n• Style Manager\n");
             richTextBox.AppendText(" • Added a Style Manager to edit styles.ini from within the Editor.\n");
@@ -212,6 +195,11 @@ namespace SLXEditor
 
             WriteBoldText(richTextBox, "\n• Keep Playtest Replays\n");
             richTextBox.AppendText(" • Option added to keep playtest replays. If checked, replays generated when playtesting a level will be saved to the 'Auto_Playtest' folder. If unchecked, this folder will be deleted when the Editor is closed.\n");
+
+            WriteBoldText(richTextBox, "\n• Global/Special Backgrounds\n");
+            richTextBox.AppendText(" • The background tiles from 'special' (amiga_blue and dos_black) are now available globally.\n");
+            richTextBox.AppendText(" • The background tiles from 'proxima_tile' are matched to their associated 'orig_*' and 'ohno_*' styles.\n");
+            richTextBox.AppendText(" • PLEASE NOTE - The tiles previously in CE versions of 'orig_*' and 'ohno_*' have now been removed to avoid duplication. They can still be accessed from these styles as before, but now point to the relevant background tile in 'proxima_tile'. This is to ensure cross-compatibility with the NeoLemmix styles.\n");
 
             WriteBoldText(richTextBox, "\n• INI Exporter/Batch Exporter\n");
             richTextBox.AppendText(" • Export individual levels to RetroLemmini (.rlv) and Lemmini (.ini)\n");
@@ -262,6 +250,11 @@ namespace SLXEditor
             richTextBox.AppendText(" • 'Missing Pieces' menu item is now only shown when relevant.\n");
             richTextBox.AppendText(" • 'Random' button is enabled by default.\n");
             richTextBox.AppendText(" • Corrected width of piece style combo when 'Random' button is enabled.\n");
+            richTextBox.AppendText(" • Added default title 'Untitled' when creating a new level.\n");
+            richTextBox.AppendText(" • Added setting for 'Always Use Auto Screen Start'.\n");
+            richTextBox.AppendText(" • Added control hints for various buttons/controls.\n");
+            richTextBox.AppendText(" • Moved 'Snap to Grid' to 'View' menu.\n");
+            richTextBox.AppendText(" • Moved 'About' to 'Help' menu.\n");
 
             WriteBoldText(richTextBox, "\n• Bugfixes\n");
             richTextBox.AppendText(" • No Overwrite checkbox is once again available for all pieces (except Rulers)\n");
@@ -292,6 +285,11 @@ namespace SLXEditor
             richTextBox.AppendText(" • Piece Search - Piece data is correctly updated after adding a piece.\n");
             richTextBox.AppendText(" • Piece Search - Trigger Effect combo now fits all items, no need for scrolling.\n");
             richTextBox.AppendText(" • Pieces tab controls are properly positioned with no overlap.\n");
+            richTextBox.AppendText(" • Talisman dialog accounts for Skill Min/Max when saving. This prevents the erroneous 'has no requirements' popup.\n");
+            richTextBox.AppendText(" • Unknown hotkey strings are tolerated (and ignored/replaced with default).\n");
+            richTextBox.AppendText(" • Entrance Hatches are only ever moved by 1 index when using Draw Sooner/Later.\n");
+            richTextBox.AppendText(" • When settings can't be saved for any reason, the Editor fails silently and logs the error rather than crashing.\n");
+            richTextBox.AppendText(" • Combos no longer pull focus from text inputs when the text is actually being edited.\n");
 
             WriteBoldText(richTextBox, $"\n\nNLEditor -> SLXEditor Updates\n");
 
